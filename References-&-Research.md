@@ -38,3 +38,26 @@ https://ionicframework.com/docs/theming/
 https://ionicframework.com/docs/ionicons/
 
 https://ionicframework.com/docs/api/
+
+# Reasearch
+http://www.thinkcontraception.ie/
+
+http://www.mentalhealthireland.ie/
+
+https://www.youtube.com/
+
+http://www.samaritans.org/
+
+http://www.aware.ie/
+
+http://www.pieta.ie/
+
+http://spunout.ie/
+
+http://ie.reachout.com/
+
+http://www.seechange.ie/
+
+http://www.alustforlife.com/
+
+http://www.mhfaireland.com/
