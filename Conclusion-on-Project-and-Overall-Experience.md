@@ -14,6 +14,7 @@ So 12/13 weeks ago when being told about this project it was a daunting task. I 
 ### Cons
 * There are things relating to the app I could have done better.
 * I could have taken a better approach on things and done more research.
+* The user has to install different things before they can run the app. 
 * Having to overhaul the project, not having taken the right steps and having to restart was something that could have been avoided.
 
 ## Conclusion
