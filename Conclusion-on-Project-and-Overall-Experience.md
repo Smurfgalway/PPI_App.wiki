@@ -1,1 +1,20 @@
-# 
+## My thoughts
+So 12/13 weeks ago when being told about this project it was a daunting task. I wasn't sure if I was prepared and knew Id have to put in the work which I did week to week. I'd set myself small milestones at first. When I first got the concept when talking to my friends in my head the execution would have got a lot smoother than it did. There Has be a lot of highs and lows with this project it has hit its aims for the most part but also missed some marks with have impacted the overall end product. I took a risk with my idea and overall project I developed in stuff I had never developed before and concepts I was very new to. Instead of going with a safe bet of a java project or something similar. Though I delivered on most aims the ones I didn't, dishearten me. Having to do a whole Project overhaul and change platforms completely due to complications and misguided/misinformed ideas and lack of solid supports for google maps with Ionic. The geolocation topic was A massive learning curve, Do I regret doing it ? No because I got to learn a lot of new things and that was what this was a huge learning experience for myself. This is what I take all college work as learning something new and see how I can implement it again in the future. Would I work with geolocation again? maybe its tough at times If I had better grasp going in it would have made things easier. My over all experience was good though this did come with a great amount of stress. I put the hours in and worked my hardest, My finished product is not going to set the world on fire but Is effective at what it does. I definitely feel my app is marketable and is needed out there especially with the topics it deals with. It's not just a general app that carries out the same function as others have done but its something that takes 2 topics that need to be talked about especially among the teens to thirties age group and adds a spin to it too. If I was to get better framework and a handle on geolocation I definitely feel this app would be useful to people. Especially the average college student. In doing my research and having dealt with issues relating to the topics, and talking to others I know there are large misconceptions about each and information needs to get out there. The functionality of the app could be better but I do feel it provides a needed service.
+
+## Pros and Cons
+### Pros 
+* the App details the topics well.
+* The App has a working map with the users location.
+* The App Shows what the user is looking for on the map within a 6 mile radius.
+* The App has various links and ways of portraying the information to the user.
+* Th App is easy use and navigate.
+* I personally learnt a lot during the whole process.
+* Open my eyes to what it is liking taking on a project of this scale and hitting the markers.
+
+### Cons
+* There are things relating to the app I could have done better.
+* I could have taken a better approach on things and done more research.
+* Having to overhaul the project, not having taken the right steps and having to restart was something that could have been avoided.
+
+## Conclusion
+I could describe this whole process as taking on something big and given it my best try. Complete learning experience with a lot of highs and lows. I enjoyed the experience and enjoyed getting things done and the positives of producing a working app at the end. There are feelings of wanting to do better but that comes with every project, and on a larger scale everything in life. I'm A big believer in there's always room to improve, and at the end of anything I will always identify what I could have done better. There are features I would have liked to have put in but the finished product is something I am happy with. If I was to do it over again I would have done a web app from the start and added more features or maybe even chosen a different functionality or crux for the project. There are many what ifs, but there is also a feeling of accomplishment and knowing I put the work in. The app does what I set out for it to do but could always do more. In conclusion, I am happy to have had this experience and use it a reference for the future and build upon it.
