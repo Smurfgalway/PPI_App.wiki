@@ -24,6 +24,11 @@ http://flask.pocoo.org/docs/0.12/quickstart/#quickstart
 https://www.python.org/doc/
 
 ## General References
+
+https://www.pythonanywhere.com/
+
+http://jinja.pocoo.org/docs/2.9/
+
 http://stackoverflow.com/
 
 https://www.w3schools.com/
